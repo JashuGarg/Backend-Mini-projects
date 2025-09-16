@@ -1,0 +1,9 @@
+get users 
+
+get users/1
+get users/2
+
+
+patch users
+
+delete users
